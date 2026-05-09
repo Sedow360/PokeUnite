@@ -1,0 +1,15 @@
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model artifacts
+data/model.pkl
+data/label_encoder.pkl
+
+# IDE
+.vscode/
+.idea/
